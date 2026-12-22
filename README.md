@@ -24,6 +24,7 @@ Each mock is a small app in one stack (Django, Node.js, C++ or Spring Boot). The
 | [mock-07-event-signup-desk](mock-07-event-signup-desk) | Event sign-up desk: events, registrations with guests, waitlist promotion, organizer summary | 6 | Node.js | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-07-event-signup-desk.zip) |
 | [mock-08-work-order-desk](mock-08-work-order-desk) | Work order desk: work orders, search and filters, role rules, status workflow, parts used, history | 6 | Spring Boot | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-08-work-order-desk.zip) |
 | [mock-09-room-booking-desk](mock-09-room-booking-desk) | Room booking desk: bookings with overlap checks, idempotent create, cancellation fees, availability, monthly report | 6 | Spring Boot | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-09-room-booking-desk.zip) |
+| [mock-10-invoice-desk](mock-10-invoice-desk) | Invoice desk: invoices with line items and rounding, send and void workflow, payments, filters and paging, aging summary | 6 | Node.js | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-10-invoice-desk.zip) |
 
 Solutions live in a separate repo so they don't show up while you practice: [ai-assisted-oa-practice-solutions](https://github.com/Anirudhpahwa/ai-assisted-oa-practice-solutions). Open them only after you finish.
 
@@ -57,7 +58,7 @@ On Windows PowerShell, if activation is blocked, run `Set-ExecutionPolicy -Scope
 </details>
 
 <details>
-<summary><b>Node.js</b> (mock 7): needs Node.js 18 or newer</summary>
+<summary><b>Node.js</b> (mocks 7 and 10): needs Node.js 18 or newer</summary>
 
 ```
 npm install
@@ -66,7 +67,7 @@ npm test
 
 No venv is needed; packages go into `node_modules` in the mock folder. The first `npm test` downloads a MongoDB binary (about 100 MB) for the in-memory test database, so you need an internet connection and a minute. You do not need to install or run MongoDB yourself. Do not run `npm start`.
 
-To run one test: `npx jest -t "create event"` (use any test name).
+To run one test: `npx jest -t "create event"` (use any test name, such as `"create event"` for mock 7 or `"create invoice"` for mock 10).
 </details>
 
 <details>
