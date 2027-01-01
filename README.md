@@ -25,6 +25,7 @@ Each mock is a small app in one stack (Django, Node.js, C++ or Spring Boot). The
 | [mock-08-work-order-desk](mock-08-work-order-desk) | Work order desk: work orders, search and filters, role rules, status workflow, parts used, history | 6 | Spring Boot | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-08-work-order-desk.zip) |
 | [mock-09-room-booking-desk](mock-09-room-booking-desk) | Room booking desk: bookings with overlap checks, idempotent create, cancellation fees, availability, monthly report | 6 | Spring Boot | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-09-room-booking-desk.zip) |
 | [mock-10-invoice-desk](mock-10-invoice-desk) | Invoice desk: invoices with line items and rounding, send and void workflow, payments, filters and paging, aging summary | 6 | Node.js | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-10-invoice-desk.zip) |
+| [mock-11-parking-garage-desk](mock-11-parking-garage-desk) | Parking garage desk: gate log, capacity, permits, grace period, daily cap, per-day summary | 6 | C++ | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-11-parking-garage-desk.zip) |
 
 Solutions live in a separate repo so they don't show up while you practice: [ai-assisted-oa-practice-solutions](https://github.com/Anirudhpahwa/ai-assisted-oa-practice-solutions). Open them only after you finish.
 
@@ -82,7 +83,7 @@ Maven is included through the wrapper (`mvnw`), so you only need a JDK; check it
 </details>
 
 <details>
-<summary><b>C++</b> (mock 6): needs <code>g++</code> with C++17 support on your PATH</summary>
+<summary><b>C++</b> (mocks 6 and 11): needs <code>g++</code> with C++17 support on your PATH</summary>
 
 ```
 test.bat        (Windows)
