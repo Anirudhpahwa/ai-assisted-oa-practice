@@ -1,6 +1,5 @@
 <p align="center">
-  <img width="49%" src="docs/images/how-it-works.png" alt="How it works: inspect the codebase, debug with an AI assistant, implement the fixes yourself, run the tests">
-  <img width="49%" src="docs/images/workspace.png" alt="Editor with the mock open, six failing tests in the terminal, and an AI assistant that has just read the rules file">
+  <img src="docs/images/demo-v2.gif" alt="30-second demo: open a mock in VS Code with an AI assistant, six tests fail, fix the bugs, six tests pass">
 </p>
 
 # AI-Assisted OA Practice
