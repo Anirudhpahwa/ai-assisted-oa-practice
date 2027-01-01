@@ -26,6 +26,7 @@ Each mock is a small app in one stack (Django, Node.js, C++ or Spring Boot). The
 | [mock-09-room-booking-desk](mock-09-room-booking-desk) | Room booking desk: bookings with overlap checks, idempotent create, cancellation fees, availability, monthly report | 6 | Spring Boot | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-09-room-booking-desk.zip) |
 | [mock-10-invoice-desk](mock-10-invoice-desk) | Invoice desk: invoices with line items and rounding, send and void workflow, payments, filters and paging, aging summary | 6 | Node.js | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-10-invoice-desk.zip) |
 | [mock-11-parking-garage-desk](mock-11-parking-garage-desk) | Parking garage desk: gate log, capacity, permits, grace period, daily cap, per-day summary | 6 | C++ | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-11-parking-garage-desk.zip) |
+| [mock-12-expense-claim-desk](mock-12-expense-claim-desk) | Expense claim desk: claims with expense lines, receipt checks, approval limits by role, paid step, filters and paging, monthly spending report | 6 | Spring Boot | [zip](https://github.com/Anirudhpahwa/ai-assisted-oa-practice/releases/latest/download/mock-12-expense-claim-desk.zip) |
 
 Solutions live in a separate repo so they don't show up while you practice: [ai-assisted-oa-practice-solutions](https://github.com/Anirudhpahwa/ai-assisted-oa-practice-solutions). Open them only after you finish.
 
@@ -72,7 +73,7 @@ To run one test: `npx jest -t "create event"` (use any test name, such as `"crea
 </details>
 
 <details>
-<summary><b>Spring Boot</b> (mocks 8 and 9): needs JDK 17 or newer</summary>
+<summary><b>Spring Boot</b> (mocks 8, 9 and 12): needs JDK 17 or newer</summary>
 
 ```
 mvnw.cmd test        (Windows)
